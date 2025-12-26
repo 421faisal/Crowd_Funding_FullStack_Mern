@@ -1,0 +1,7 @@
+NAME: MongoServerError
+MESSAGE: db already exists with different case already have: [Crowdfunding] trying to create [crowdfunding]
+CODE: 13297
+STACK: MongoServerError: db already exists with different case already have: [Crowdfunding] trying to create [crowdfunding]
+    at C:\Users\421fa\Downloads\CrowdFundingBackend\node_modules\mongodb\lib\operations\insert.js:50:33
+    at C:\Users\421fa\Downloads\CrowdFundingBackend\node_modules\mongodb\lib\operations\command.js:84:64
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
